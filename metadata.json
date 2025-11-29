@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LinguaLink",
+  "description": "A real-time language exchange platform connecting learners with AI-powered native speakers for instant practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
